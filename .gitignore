@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Expo / React Native build artifacts
+.expo/
+.expo-shared/
+dist/
+web-build/
+android/
+ios/
+*.apk
+*.aab
+*.ipa
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local data: official exam packages and SQLite databases are never committed
+data/packages/*
+!data/packages/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+
+# Logs and OS files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db

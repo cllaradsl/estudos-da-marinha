@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Estudos da Marinha",
+    "slug": "estudos-da-marinha",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "estudosdamarinha",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B2545"
+    },
+    "android": {
+      "package": "com.cllaradsl.estudosdamarinha",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B2545"
+      },
+      "permissions": []
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "plugins": []
+  }
+}
